@@ -3,62 +3,50 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Synapse — ერთიანი სივრცე სააგენტოებისთვის,საზოგადოებებისა და გუნდებისთვის პროექტის დალაგებისა და შედეგების დანახვისთვის">
-  <title>Synapse — სადაც გუნდები მარტივად თანხმდებიან და საქმე წინ მიდის </title>
+  <meta name="description" content="Synapse — ერთიანი სამუშაო სივრცე პროექტების მართვისა და გუნდური ანალიტიკისთვის">
+  <title>Synapse — გუნდური მუშაობა და ანალიტიკა</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-  <header class="site-header" id="top">
-    <div class="container nav-container">
-      <a href="#top" class="brand-logo" aria-label="Synapse მთავარი გვერდი">
-        <span class="logo-mark" aria-hidden="true">
-          <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
-            <rect x="2" y="2" width="10" height="10" rx="2.5" fill="#D95D39"/>
-            <rect x="16" y="2" width="10" height="10" rx="2.5" fill="#2D4A3E"/>
-            <rect x="2" y="16" width="10" height="10" rx="2.5" fill="#2D4A3E"/>
-            <rect x="16" y="16" width="10" height="10" rx="2.5" fill="#D95D39"/>
-          </svg>
-        </span>
-        <span class="logo-text">SYNAPSE</span>
-      </a>
+  <a class="skip-link" href="#main-content">შინაარსზე გადასვლა</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#hero-banner" class="logo">Synapse</a>
 
       <nav class="main-nav" aria-label="მთავარი ნავიგაცია">
         <ul class="nav-list">
-          <li><a href="#capabilities" class="nav-link">პლატფორმა</a></li>
-          <li><a href="#collaboration" class="nav-link">გადაწყვეტილებები</a></li>
-          <li><a href="#pricing" class="nav-link">ტარიფები</a></li>
-          <li><a href="#journal" class="nav-link">ბლოგი</a></li>
-          <li><a href="#contact" class="nav-link">კონტაქტი</a></li>
+          <li><a href="#hero-banner">მთავარი</a></li>
+          <li><a href="#features">შესაძლებლობები</a></li>
+          <li><a href="#plans-comparison">ტარიფები</a></li>
+          <li><a href="#blog">ბლოგი</a></li>
+          <li><a href="#contact">კონტაქტი</a></li>
         </ul>
       </nav>
 
-      <div class="nav-actions">
-        <a href="#contact" class="btn btn-outline">შესვლა</a>
+      <div class="header-actions">
         <a href="#contact" class="btn btn-primary">დაწყება</a>
       </div>
     </div>
   </header>
 
-  <main>
-    <section id="hero-banner" class="hero-section">
+  <main id="main-content">
+    <section id="hero-banner" class="hero-section" aria-labelledby="hero-title">
       <div class="container hero-grid">
         <div class="hero-content">
-          <span class="eyebrow-badge">ახალი თაობის სამუშაო სივრცე</span>
-          <h1>სადაც გუნდები <span class="text-accent">სინქრონულად</span> ვითარდებიან.</h1>
-          <p class="hero-subtitle">
-            ერთიანი პლათფორმა <b>თანამედროვე სააგენტოების</b>, <i>შემოქმედებითი საზოგადოებებისა</i> და კროს-ფუნქციური გუნდების ეფექტური მართვისა და ანალიტიკისთვის.<br>
-            დაგეგმეთ პროექტები სწრაფად,მარტივად და გამჭვირვალედ.
+          <h1 id="hero-title">მართეთ პროექტები და გუნდური მუშაობა ერთ სივრცეში</h1>
+          <p class="hero-text">
+            Synapse ეხმარება გუნდებს <b>ამოცანების ორგანიზებაში</b>,<br>
+            <i>ანალიტიკის თვალყურის დევნებაში</i> და <em>სწრაფ გადაწყვეტილებებში</em>.
           </p>
           <div class="hero-buttons">
-            <a href="#contact" class="btn btn-primary btn-lg">უფასო დაწყება</a>
+            <a href="#contact" class="btn btn-primary btn-lg">უფასოდ დაწყება</a>
             <a href="#media-demo" class="btn btn-secondary btn-lg">ვიდეო მიმოხილვა</a>
           </div>
           <p class="hero-note">
-            <strong>4.9/5 შეფასება</strong> &bull; <em>საკრედიტო ბარათის გარეშე</em> &bull; <abbr title="Software as a Service">SaaS</abbr> ეკოსისტემა
+            <strong>4.9/5 შეფასება</strong> &bull; <em>საკრედიტო ბარათის გარეშე</em> &bull; <abbr title="Application Programming Interface">API</abbr> მხარდაჭერა
           </p>
         </div>
 
@@ -68,165 +56,128 @@
             alt="ანალიტიკური პანელი და გუნდური მუშაობის ვიზუალიზაცია"
             width="600"
             height="420"
+            loading="eager"
+            decoding="async"
           >
           <figcaption class="visually-hidden">Synapse-ის სამუშაო გარემოსა და ანალიტიკის ინტერფეისი</figcaption>
         </figure>
       </div>
     </section>
 
-    <hr class="section-divider">
+    <hr class="divider">
 
-    <section class="partners-section" aria-label="პარტნიორი კომპანიები">
+    <section class="partners-section" aria-labelledby="partners-title">
       <div class="container">
-        <p class="section-kicker center-text">გვენდობა 12.000-ზე მეტი პროგრესული გუნდი მსოფლიოში</p>
-        <div class="partners-grid">
-          <span class="partner-item">VERTEX</span>
-          <span class="partner-item">NEXUS</span>
-          <span class="partner-item">KINETIC</span>
-          <span class="partner-item">AURA LABS</span>
-          <span class="partner-item">BEACON</span>
-          <span class="partner-item">STRATA</span>
-        </div>
+        <h2 id="partners-title">ჩვენი პარტნიორები და კლიენტები</h2>
+        <p class="section-subtitle">გუნდები,რომლებიც ყოველდღიურად იყენებენ პლათფორმას</p>
+        <ul class="partners-list">
+          <li>Northstar</li>
+          <li>Pixelgrade</li>
+          <li>Nextcent</li>
+          <li>Harbor Labs</li>
+          <li>CloudBridge</li>
+        </ul>
       </div>
     </section>
 
-    <section id="capabilities" class="features-section">
+    <section id="features" class="features-section" aria-labelledby="features-title">
       <div class="container">
-        <header class="section-header">
-          <span class="section-kicker">მოდულური შესაძლებლობები</span>
-          <h2>შექმნილია საერთო პროგრესისთვის</h2>
-          <p class="indented-text">ყველა საჭირო ინსტრუმენტი ორგანიზაციის კოორდინაციის,ანალიზისა და მასშტაბირებისთვის ერთ სივრცეში.</p>
-        </header>
+        <h2 id="features-title">მართეთ მთელი სამუშაო პროცესი ერთ სისტემაში</h2>
+        <p class="section-subtitle">ვისთვის არის განკუთვნილი Synapse</p>
 
-        <div class="cards-grid-3">
+        <div class="cards-grid">
           <article class="feature-card">
-            <div class="icon-box" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <circle cx="12" cy="8" r="4"/>
-                <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/>
-              </svg>
-            </div>
-            <h3>საზოგადოების სივრცეები</h3>
-            <p>გააერთიანეთ ფორუმები,პროექტები და ღონისძიებები საერთო ჰაბებში თქვენი გუნდის სამუშაო რითმის მიხედვით.</p>
+            <h3>სტარტაპები და გუნდები</h3>
+            <p>დავალებების სწრაფი განაწილება,ვადების კონტროლი და საერთო სივრცე ყოველდღიური მუშაობისთვის.</p>
           </article>
 
           <article class="feature-card">
-            <div class="icon-box" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M3 3v18h18"/>
-                <path d="M7 15l4-4 4 3 5-6"/>
-              </svg>
-            </div>
-            <h3>ერთიანი ანალიტიკა</h3>
-            <p>აკონტროლეთ ჩართულობა,ამოცანების შესრულების სიჩქარე და რესურსების განაწილება ავტომატური რეპორტებით.</p>
+            <h3>სააგენტოები</h3>
+            <p>რამდენიმე პროექტის პარალელური მართვა,სტატუსების განახლება და გამჭვირვალე ანგარიშგება.</p>
           </article>
 
           <article class="feature-card">
-            <div class="icon-box" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <rect x="3" y="3" width="7" height="7" rx="1"/>
-                <rect x="14" y="14" width="7" height="7" rx="1"/>
-                <path d="M10 6.5h4a2 2 0 0 1 2 2V14"/>
-              </svg>
-            </div>
-            <h3>სააგენტოს პროცესები</h3>
-            <p>კლიენტების პორტალები,ეტაპების კონტროლი და დამტკიცების ჯაჭვები ერთ გამჭვირვალე სამუშაო გარემოში.</p>
+            <h3>ორგანიზაციები</h3>
+            <p>დეპარტამენტების კოორდინაცია,როლების მართვა და ანალიტიკური მონაცემების ერთიანი ხედი.</p>
           </article>
         </div>
-
-        <aside class="info-callout" aria-label="სასარგებლო შენიშვნა">
-          <strong>ახალი ფუნქცია:</strong> ავტომატური ინტეგრაცია Figma-სთან და GitHub-თან უკვე ხელმისაწვდომია ყველა ტარიფზე.
+        <aside class="info-callout" aria-label="მნიშვნელოვანი ინფორმაცია">
+          <strong>ახალი ფუნქცია:</strong> ავტომატური ანგარიშები უკვე ხელმისაწვდომია ყველა ტარიფზე.
         </aside>
       </div>
     </section>
 
-    <section id="collaboration" class="split-section">
-      <div class="container split-grid">
-        <div class="split-media" id="media-demo">
-          <video controls muted loop preload="metadata" poster="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=80" width="560" height="320">
-            <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
-            თქვენი ბრაუზერი არ უჭერს მხარს ვიდეო ტეგს.
-          </video>
-
-          <div class="audio-bar">
-            <span class="audio-label">მოუსმინეთ პოდკასტის ანონსს (Audio):</span>
-            <audio controls preload="none">
-              <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-audio/t-rex-roar.mp3" type="audio/mpeg">
-              თქვენი ბრაუზერი არ უჭერს მხარს აუდიო ტეგს.
-            </audio>
-          </div>
+    <section class="info-stats-section" aria-labelledby="stats-title">
+      <div class="container stats-grid">
+        <div class="stats-intro">
+          <h2 id="stats-title">შედეგები,რომლებიც რიცხვებში ჩანს</h2>
+          <p>რეგულარული სამუშაო პროცესით გუნდები ამცირებენ დაკარგულ დროს და აჩქარებენ შედეგებს.</p>
         </div>
 
-        <div class="split-content">
-          <span class="section-kicker">თანამშრომლობა მასშტაბურად</span>
-          <h2>გააერთიანეთ გუნდი და პროექტები ერთ სივრცეში</h2>
-          <p class="indented-text">
-            დეცენტრალიზებული გუნდები ინარჩუნებენ სინქრონიზაციას რეალურ დროში უკუკავშირითა და საერთო დოკუმენტაციით. <em>ნაკლები შეხვედრა,მეტი რეალური შედეგი.</em>
-          </p>
-
-          <div class="metrics-row">
-            <div class="metric-box">
-              <span class="metric-value">14 დღე</span>
-              <span class="metric-label">პროექტის დაჩქარება საშუალოდ</span>
-            </div>
-            <div class="metric-box">
-              <span class="metric-value">88%</span>
-              <span class="metric-label">ზედმეტი შეხვედრების შემცირება</span>
-            </div>
+        <dl class="stats-list">
+          <div class="stat-item">
+            <dt>აქტიური მომხმარებელი</dt>
+            <dd>24,500+</dd>
           </div>
-
-          <blockquote class="inline-quote" cite="https://synapse-platform.ge">
-            „Synapse-მა ჩვენი 120-კაციანი დისტანციური გუნდის კომუნიკაცია სრულიად შეცვალა პირველივე თვეში.“
-          </blockquote>
-        </div>
+          <div class="stat-item">
+            <dt>დასრულებული პროექტი</dt>
+            <dd>8,900+</dd>
+          </div>
+          <div class="stat-item">
+            <dt>გუნდური შეხვედრა</dt>
+            <dd>15,300+</dd>
+          </div>
+          <div class="stat-item">
+            <dt>საშუალო დაზოგილი დრო</dt>
+            <dd>35%</dd>
+          </div>
+        </dl>
+      </div>
+      <div class="container">
+        <blockquote class="inline-quote">
+          „Synapse-მა გუნდური კომუნიკაცია უფრო სწრაფი და გამჭვირვალე გახადა.“
+        </blockquote>
       </div>
     </section>
 
-    <section id="pricing" class="pricing-section">
+    <section id="plans-comparison" class="section-block" aria-labelledby="comparison-heading">
       <div class="container">
-        <header class="section-header">
-          <span class="section-kicker">გამჭვირვალე პირობები</span>
-          <h2>შეადარეთ სატარიფო გეგმები</h2>
-          <p>აირჩიეთ თქვენი გუნდის ზომასა და მიზნებზე მორგებული პაკეტი.</p>
-        </header>
+        <h2 id="comparison-heading">პაკეტების შედარება</h2>
+        <p class="section-subtitle">შეადარეთ ძირითადი პირობები სხვადასხვა ზომის გუნდებისთვის</p>
 
-        <div class="table-wrapper">
-          <table class="pricing-table">
-            <caption>Synapse-ის სატარიფო პაკეტების დეტალური შედარება (2026)</caption>
+        <div class="table-wrap">
+          <table class="data-table">
+            <caption>Synapse-ის პაკეტების შედარებითი ცხრილი</caption>
             <thead>
               <tr>
-                <th rowspan="2" scope="col">ფუნქციონალი</th>
-                <th colspan="3" scope="colgroup">სატარიფო გეგმები</th>
-              </tr>
-              <tr>
-                <th scope="col">Starter (უფასო)</th>
-                <th scope="col">Pro ($29 / თვე)</th>
-                <th scope="col">Enterprise ($79 / თვე)</th>
+                <th scope="col">პარამეტრი</th>
+                <th scope="col">სტარტერი</th>
+                <th scope="col">გუნდური</th>
+                <th scope="col">კორპორაციული</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <th scope="row">აქტიური წევრების რაოდენობა</th>
-                <td>10 მომხმარებლამდე</td>
-                <td>50 მომხმარებლამდე</td>
+                <th scope="row">გუნდის წევრები</th>
+                <td>5 წევრამდე</td>
+                <td>50 წევრამდე</td>
                 <td>შეუზღუდავი</td>
               </tr>
               <tr>
-                <th scope="row">სამუშაო სივრცეები და პროექტები</th>
-                <td>3 აქტიური პროექტი</td>
+                <th scope="row">მხარდაჭერა</th>
+                <td colspan="2">ელფოსტით და ჩათით</td>
+                <td>24/7 პირადი მენეჯერი</td>
+              </tr>
+              <tr>
+                <th scope="row" rowspan="2">ანალიტიკა და ისტორია</th>
+                <td>ბაზისური დაფა</td>
+                <td>გაფართოებული დაფა</td>
+                <td>სრული ანალიტიკა</td>
+              </tr>
+              <tr>
+                <td>30 დღე</td>
+                <td>1 წელი</td>
                 <td>შეუზღუდავი</td>
-                <td>შეუზღუდავი + დეპარტამენტები</td>
-              </tr>
-              <tr>
-                <th scope="row">ანალიტიკა და რეპორტინგი</th>
-                <td>საბაზისო სტატისტიკა</td>
-                <td colspan="2">გაფართოებული ავტომატური რეპორტები და CSV/PDF ექსპორტი</td>
-              </tr>
-              <tr>
-                <th scope="row">ტექნიკური მხარდაჭერა</th>
-                <td>ელ-ფოსტით (24 სთ)</td>
-                <td>პრიორიტეტული ჩატი</td>
-                <td>პერსონალური მენეჯერი 24/7</td>
               </tr>
             </tbody>
           </table>
@@ -234,207 +185,166 @@
       </div>
     </section>
 
-    <section id="journal" class="journal-section">
+    <section id="media-demo" class="section-block" aria-labelledby="media-heading">
       <div class="container">
-        <header class="section-header">
-          <span class="section-kicker">გამოცდილება და სტატიები</span>
-          <h2>Synapse-ის ჟურნალიდან</h2>
-          <p>პრაქტიკული რჩევები ეფექტური გუნდებისა და ციფრული სააგენტოების სამართავად.</p>
-        </header>
+        <h2 id="media-heading">ვიდეო მიმოხილვა</h2>
+        <p class="section-subtitle">მოკლე ჩვენება, თუ როგორ მუშაობს სამუშაო დაფები</p>
 
-        <div class="cards-grid-3">
-          <article class="journal-card">
+        <div class="media-box">
+          <video controls preload="metadata" width="640">
+            <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+            თქვენი ბრაუზერი არ უჭერს მხარს ვიდეოს ჩვენებას.
+          </video>
+          <div class="audio-bar">
+            <span class="audio-label">მოკლე აუდიო-მიმოხილვა</span>
+            <audio controls preload="none">
+              <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-audio/t-rex-roar.mp3" type="audio/mpeg">
+              თქვენი ბრაუზერი არ უჭერს მხარს აუდიოს ჩვენებას.
+            </audio>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="blog" class="blog-section" aria-labelledby="blog-title">
+      <div class="container">
+        <h2 id="blog-title">ბოლო სიახლეები და რჩევები</h2>
+        <div class="cards-grid">
+          <article class="blog-card">
             <img
-              src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=600&q=80"
-              alt="გუნდის შეხვედრა თანამედროვე ოფისში"
+              src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=600&q=80"
+              alt="გუნდის წევრები მაგიდასთან მუშაობისას"
               width="400"
               height="240"
+              loading="lazy"
+              decoding="async"
             >
-            <div class="journal-body">
-              <span class="card-tag">ქეისი</span>
-              <h3>როგორ გაზარდა Studio Forma-მ პროდუქტიულობა 120 წევრთან ერთად</h3>
-              <a href="#contact" class="text-link">სრულად წაკითხვა &rarr;</a>
+            <div class="blog-card-body">
+              <h3>როგორ ავაწყოთ მკაფიო ამოცანები გუნდში</h3>
+              <p>პრაქტიკული რჩევები,რომ დავალებები ყველასთვის გასაგები და გაზომვადი იყოს.</p>
+              <a href="#contact" class="text-link">მეტის ნახვა</a>
             </div>
           </article>
 
-          <article class="journal-card">
+          <article class="blog-card">
             <img
-              src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=600&q=80"
-              alt="ლეპტოპი სამუშაო მაგიდაზე"
+              src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80"
+              alt="ანალიტიკური გრაფიკები ეკრანზე"
               width="400"
               height="240"
+              loading="lazy"
+              decoding="async"
             >
-            <div class="journal-body">
-              <span class="card-tag">სამუშაო პროცესი</span>
-              <h3>ციფრული ჰაბის დაგეგმვა დისტანციური სააგენტოებისთვის</h3>
-              <a href="#contact" class="text-link">სრულად წაკითხვა &rarr;</a>
+            <div class="blog-card-body">
+              <h3>პროგრესის შეფასება ზედმეტი შეხვედრების გარეშე</h3>
+              <p>როგორ დავინახოთ რეალური სურათი სტატუსებისა და რეპორტების დახმარებით.</p>
+              <a href="#contact" class="text-link">მეტის ნახვა</a>
             </div>
           </article>
 
-          <article class="journal-card">
+          <article class="blog-card">
             <img
               src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=600&q=80"
-              alt="ანალიტიკური მონაცემების განხილვა გუნდში"
+              alt="გუნდური განხილვა და იდეების გაზიარება"
               width="400"
               height="240"
+              loading="lazy"
+              decoding="async"
             >
-            <div class="journal-body">
-              <span class="card-tag">გზამკვლევი</span>
-              <h3>საზოგადოების ჩართულობის მთავარი მეტრიკების გაზომვა</h3>
-              <a href="#contact" class="text-link">სრულად წაკითხვა &rarr;</a>
+            <div class="blog-card-body">
+              <h3>სწრაფი ადაპტაცია ახალი წევრებისთვის</h3>
+              <p>მარტივი სტრუქტურა,რომელიც ახალ თანამშრომლებს პირველივე დღეს ეხმარება.</p>
+              <a href="#contact" class="text-link">მეტის ნახვა</a>
             </div>
           </article>
         </div>
       </div>
     </section>
-     <section id="contact" class="contact-section">
-      <div class="container contact-grid">
-        <div class="contact-info">
-          <span class="section-kicker">დაიწყეთ დღესვე</span>
-          <h2>მზად ხართ გააერთიანოთ თქვენი გუნდის სამუშაო პროცესები?</h2>
-          <p>შეავსეთ ფორმა პერსონალური დემო-პრეზენტაციის დასაჯავშნად ან უფასო სატესტო პერიოდის გასააქტიურებლად.</p>
-          <ul class="contact-highlights">
-            <li>სრული წვდომა 14 დღის განმავლობაში</li>
-            <li>უფასო მიგრაცია არსებული პლატფორმებიდან</li>
-            <li>პირდაპირი კავშირი: <a href="mailto:hello@synapse-platform.ge" class="inline-mail">hello@synapse-platform.ge</a></li>
-          </ul>
 
-          <div class="map-embed">
-            <iframe
-              src="https://www.openstreetmap.org/export/embed.html?bbox=44.7700%2C41.7050%2C44.8050%2C41.7250&amp;layer=mapnik"
-              title="Synapse-ის ოფისის მდებარეობა თბილისში"
-              loading="lazy"
-            ></iframe>
-          </div>
-        </div>
+    <section id="contact" class="section-block" aria-labelledby="contact-heading">
+      <div class="container">
+        <h2 id="contact-heading">მოითხოვეთ დემო ან დაგვიკავშირდით</h2>
+        <p class="section-subtitle">შეავსეთ ფორმა და გუნდის წარმომადგენელი დაგიკავშირდებათ</p>
 
         <form class="contact-form" action="#" method="post" autocomplete="on">
-          <fieldset>
-            <legend>საკონტაქტო და კომპანიის ინფორმაცია</legend>
+          <fieldset class="form-group">
+            <legend>საკონტაქტო მონაცემები</legend>
 
-            <div class="form-row">
-              <div class="form-group">
-                <label for="full-name">სახელი და გვარი *</label>
-                <input type="text" id="full-name" name="full_name" placeholder="მაგ: გიორგი ბერიძე" required minlength="2" maxlength="60">
-              </div>
-
-              <div class="form-group">
-                <label for="work-email">სამუშაო ელ-ფოსტა *</label>
-                <input type="email" id="work-email" name="work_email" placeholder="name@company.ge" required>
-              </div>
+            <div class="form-field">
+              <label for="full-name">სახელი და გვარი</label>
+              <input
+                type="text"
+                id="full-name"
+                name="full_name"
+                autocomplete="name"
+                placeholder="მაგ: მარიამ ბაჩალიაშვილი"
+                minlength="2"
+                maxlength="80"
+                required
+              >
             </div>
 
-            <div class="form-row">
-              <div class="form-group">
-                <label for="phone">ტელეფონის ნომერი</label>
-                <input type="tel" id="phone" name="phone" placeholder="+995 5XX XX XX XX" pattern="^\+?[0-9\s\-]{9,18}$">
-              </div>
-
-              <div class="form-group">
-                <label for="team-members">წევრების რაოდენობა (1 - 500) *</label>
-                <input type="number" id="team-members" name="team_members" min="1" max="500" value="10" required>
-              </div>
+            <div class="form-field">
+              <label for="email">ელფოსტა</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                autocomplete="email"
+                placeholder="name@example.com"
+                required
+              >
             </div>
 
-            <div class="form-group">
-              <label for="team-type">ორგანიზაციის ტიპი *</label>
-              <select id="team-type" name="team_type" required>
-                <option value="">აირჩიეთ კატეგორია</option>
-                <option value="agency">ციფრული სააგენტო</option>
-                <option value="community">საზოგადოება / ასოციაცია</option>
-                <option value="startup">სტარტაპი / IT გუნდი</option>
-              </select>
-            </div>
-          </fieldset>
-
-          <fieldset>
-            <legend>დამატებითი დეტალები</legend>
-
-            <div class="form-group">
-              <span class="group-title">სასურველი ტარიფი:</span>
-              <div class="radio-group">
-                <label class="inline-label">
-                  <input type="radio" name="plan" value="starter" checked> Starter 
-                </label>
-                <label class="inline-label">
-                  <input type="radio" name="plan" value="pro"> Pro
-                </label>
-                <label class="inline-label">
-                  <input type="radio" name="plan" value="enterprise"> Enterprise
-                </label>
-              </div>
+            <div class="form-field">
+              <label for="phone">ტელეფონის ნომერი</label>
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                autocomplete="tel"
+                placeholder="599 12 34 56"
+                pattern="[0-9+\-\s]{6,20}"
+              >
             </div>
 
-            <div class="form-group">
-              <label for="message">თქვენი მიზანი ან შეტყობინება</label>
-              <textarea id="message" name="message" rows="3" maxlength="500" placeholder="მოგვწერეთ მოკლედ თქვენი პროექტის შესახებ..."></textarea>
-            </div>
-
-            <div class="form-group">
-              <label class="inline-label">
-                <input type="checkbox" name="terms" value="accepted" required>
-                ვეთანხმები კონფიდენციალურობის პოლიტიკასა და მომსახურების პირობებს *
-              </label>
+            <div class="form-field form-checkbox">
+              <input type="checkbox" id="accept-terms" name="accept_terms" required>
+              <label for="accept-terms">ვეთანხმები პირობებს</label>
             </div>
           </fieldset>
 
-          <div class="form-actions">
-            <button type="submit" class="btn btn-primary btn-lg">მოთხოვნის გაგზავნა</button>
-            <button type="reset" class="btn btn-outline">გასუფთავება</button>
-          </div>
+          <button type="submit" class="btn btn-primary">გაგზავნა</button>
         </form>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-grid">
+    <div class="container footer-inner">
       <div class="footer-brand">
-        <a href="#top" class="brand-logo footer-logo">
-          <span class="logo-text">SYNAPSE</span>
-        </a>
-        <p>ერთიანი თანამშრომლობისა და ანალიტიკის ეკოსისტემა თანამედროვე ორგანიზაციებისთვის.</p>
-        <div class="social-links">
-          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
-          <a href="https://x.com" target="_blank" rel="noopener noreferrer">X (Twitter)</a>
-        </div>
+        <a href="#hero-banner" class="logo logo-light">Synapse</a>
+        <p>სამუშაო სივრცე და ანალიტიკა თანამედროვე გუნდებისთვის.</p>
+        <p><a href="mailto:info@synapse.ge">info@synapse.ge</a></p>
       </div>
 
-      <div class="footer-col">
-        <h3>პროდუქტი</h3>
+      <div class="footer-links">
+        <h3>ნავიგაცია</h3>
         <ul>
-          <li><a href="#capabilities">შესაძლებლობები</a></li>
-          <li><a href="#collaboration">ანალიტიკა</a></li>
-          <li><a href="#pricing">ტარიფები</a></li>
+          <li><a href="#features">შესაძლებლობები</a></li>
+          <li><a href="#plans-comparison">ტარიფები</a></li>
+          <li><a href="#blog">ბლოგი</a></li>
+          <li><a href="#contact">კონტაქტი</a></li>
         </ul>
       </div>
 
-      <div class="footer-col">
-        <h3>რესურსები</h3>
+      <div class="footer-links">
+        <h3>გარე რესურსები</h3>
         <ul>
-          <li><a href="#journal">ბლოგი</a></li>
-          <li><a href="#media-demo">ვიდეო დემო</a></li>
-          <li><a href="#contact">მხარდაჭერა</a></li>
+          <li><a href="https://github.com/bachaliashvilimariami3-rgb/mariami333" target="_blank" rel="noopener noreferrer">GitHub რეპოზიტორია</a></li>
         </ul>
       </div>
-
-      <div class="footer-newsletter">
-        <h4>სიახლეების გამოწერა</h4>
-        <p>მიიღეთ ყოველკვირეული რჩევები გუნდური მუშაობის შესახებ.</p>
-        <form class="newsletter-form" action="#" method="post">
-          <label for="newsletter-email" class="visually-hidden">ელ-ფოსტა სიახლეებისთვის</label>
-          <input type="email" id="newsletter-email" name="newsletter_email" placeholder="თქვენი ელ-ფოსტა" required>
-          <button type="submit" class="btn btn-primary">გამოწერა</button>
-        </form>
-      </div>
-    </div>
-
-    <div class="container footer-bottom">
-      <p>&copy; 2026 Synapse Inc. ყველა უფლება დაცულია.</p>
-      <a href="#top" class="back-to-top">ზემოთ დაბრუნება &uarr;</a>
     </div>
   </footer>
-
 </body>
 </html>
